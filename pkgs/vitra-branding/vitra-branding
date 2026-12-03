@@ -1,7 +1,7 @@
 #!/bin/bash
 # vitra-branding: makes the system say "Vitra" (os-release, issue)
 # Runs on install and after every update of "filesystem", which would put "Arch Linux" back.
-# (c) 2026 34 & Claude - GPL-3.0-or-later
+# (c) 2026 34 & Buffy - GPL-3.0-or-later
 set -e
 rm -f /etc/os-release
 cat > /etc/os-release <<'OS'

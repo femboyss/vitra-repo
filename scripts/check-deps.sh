@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # vitra-repo: can every [vitra] package be installed on a CLEAN Vitra/Arch system?
-# (c) 2026 34 & Claude - GPL-3.0
+# (c) 2026 34 & Buffy - GPL-3.0
 #
 # Uses its own pacman config with only core, extra, multilib and [vitra]
 # (not the repos of the machine you run it on, e.g. SteamOS holo/jupiter),

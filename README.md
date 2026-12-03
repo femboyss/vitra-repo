@@ -3,7 +3,7 @@
 Package repository for **Vitra**, an Arch-based Linux distribution.
 Browse the packages: **vitra-web** -> https://femboyss.github.io/vitra-web
 
-(c) 2026 34 & Claude. Licensed under GPL-3.0.
+(c) 2026 34 & Buffy. Licensed under GPL-3.0.
 
 ## Use it on Arch / Vitra
 
@@ -57,4 +57,4 @@ Einbinden: den `[vitra]`-Block von oben ans Ende von `/etc/pacman.conf`, dann
 Pakete liegen in `pkgs/<name>/PKGBUILD`. `scripts/build.sh` baut sie, `scripts/publish.sh`
 laedt sie ins GitHub-Release `x86_64` hoch. Fertige Pakete kommen nie ins Git, nur ins Release.
 
-(c) 2026 34 & Claude. Lizenz: GPL-3.0.
+(c) 2026 34 & Buffy. Lizenz: GPL-3.0.

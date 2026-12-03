@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # vitra-repo build script
-# (c) 2026 34 & Claude - GPL-3.0
+# (c) 2026 34 & Buffy - GPL-3.0
 # Baut alle (oder ausgewaehlte) Pakete aus pkgs/ und erzeugt die pacman-Datenbank.
 set -euo pipefail
 

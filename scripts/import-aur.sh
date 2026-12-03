@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # vitra-repo: copy AUR packages into pkgs/ so [vitra] ships them prebuilt
-# (c) 2026 34 & Claude - GPL-3.0
+# (c) 2026 34 & Buffy - GPL-3.0
 #
 #   ./scripts/import-aur.sh wlogout darkly-bin ...   import / update from the AUR
 #   (package names or pkgbases; split packages are imported by their pkgbase)

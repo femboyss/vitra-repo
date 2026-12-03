@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # vitra-repo publish script
-# (c) 2026 34 & Claude - GPL-3.0
+# (c) 2026 34 & Buffy - GPL-3.0
 # Laedt out/x86_64/ ins GitHub-Release "x86_64" hoch und kopiert packages.json nach vitra-web.
 set -euo pipefail
 

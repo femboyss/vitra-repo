@@ -71,6 +71,14 @@ package_glassy-shell() {
 exec bash /usr/share/glassy/install.sh --deploy "${1:-upgrade}"
 HOOK
 
+    # vtx profile linux|windows|mac -> look, key symbols and title bars of glassy
+    install -Dm755 /dev/stdin "$pkgdir/usr/share/vitra/profile.d/glassy-shell.sh" <<'PROFILE_HOOK'
+#!/usr/bin/env bash
+# glassy-shell: vtx profile <linux|windows|mac>, also re-applied after a deploy
+[[ -x /usr/bin/glassy ]] || exit 0
+exec /usr/bin/glassy --platform "${1:-linux}"
+PROFILE_HOOK
+
     install -Dm644 LICENSE-illogical-impulse "$pkgdir/usr/share/licenses/glassy-shell/LICENSE"
     install -Dm644 README.md "$pkgdir/usr/share/doc/glassy-shell/README.md"
 }
